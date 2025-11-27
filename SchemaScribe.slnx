@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Driver/Driver.csproj" />
+  <Project Path="SchemaScribe/SchemaScribe.csproj" />
+</Solution>
